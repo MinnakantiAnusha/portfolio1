@@ -1,512 +1,198 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anusha Minnakanti</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="https://kit.fontawesome.com/0399badfd1.js" crossorigin="anonymous"></script>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anusha Minnakanti | Finacle Developer</title>
+<meta name="description" content="System Engineer at Infosys (Finacle unit) building core banking and event-driven lending solutions for DNB Bank.">
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/0399badfd1.js" crossorigin="anonymous"></script>
 </head>
 <body>
-    <nav id="navbar-example2" class="navbar px-3">
-        <a class="navbar-name" href="#">Anusha Minnakanti</a>
-        <ul class="nav">
-          <li class="nav-item">
-            <a class="nav-link" href="#scrollspyHeading1">ABOUT</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#scrollspyHeading2">SKILLS</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#scrollspyHeading3">EDUCATION</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#scrollspyHeading4">PROJECTS</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#scrollspyHeading5">INTERNSHIPS</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#scrollspyHeading6">CERTIFICATES</a>
-          </li>
-        </ul>
-    </nav>
+<canvas id="bg" aria-hidden="true"></canvas>
 
-    <div class="heady">
-        <div class="container">
-            <div class="row">
-                <div class="col-6 sm-3 intro">
-                    <h1 style="padding-top: 130px; color: white; font-weight: bold; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; font-size: 50px;">
-                      <span>Hello, </span>  <br>       
-                      This is <span style="color: palevioletred;">ANUSHA MINNAKANTI.  </span>  
-                    </h1>                 
-                    <h2 style="padding-top: 20px;font-weight: bold; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
-                      <span>Emerging Tech Enthusiast, <br></span>                  
-                      <span>Ambitious B.Tech Student</span>
-                    </h2><br>
-                    <span><a class="resumebtn" href="Resume.pdf" download>Resume</a></span><br><br>
-                    <div class="link-icons-1">
-                        <a target="_blank" href="https://www.linkedin.com/in/minnakanti-anusha-bbb1b824a/"><i class="fa-brands fa-linkedin"></i></a>
-                        <a target="_blank" href="https://github.com/MinnakantiAnusha"><i class="fa-brands fa-github"></i></a>
-                        <a target="_blank" href="mailto:minnakantianusha0@gmail.com"><i class="fa-solid fa-envelope"></i></a>
-                        
-                    </div>
-                </div>
-                <div class="col-6">
-                    <img class="resumeimg" src="resume.png" width="100%">
-                </div>
-            </div>
-        </div>
+<div class="ticker"><div class="ticker-track">
+  <span>LOAN FACILITIES <b>▲ ACTIVE</b></span><span>DRAWDOWNS <b>▲ POSTED</b></span><span>REPAYMENT SCHEDULES <b>▲ SYNCED</b></span>
+  <span>INTEREST CYCLES <b>▲ CLOSED</b></span><span>KAFKA · AVRO <i>● STREAMING</i></span><span>DDS <b>▲ VALIDATED</b></span>
+  <span>FINACLE CORE BANKING <i>● ONLINE</i></span><span>CI/CD <b>▲ GREEN</b></span>
+</div></div>
+
+<nav><div class="wrap">
+  <a href="#home" class="logo">anusha<em>.</em>dev</a>
+  <button class="burger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-menu">☰</button>
+  <ul id="main-menu">
+    <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li>
+    <li><a href="#certs">Certifications</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header id="home" class="hero"><div class="wrap">
+  <div>
+    <span class="badge"><i class="dot"></i> Infosys · Finacle Unit · DNB Bank</span>
+    <h1>Hi, I'm <span class="grad">Anusha Minnakanti</span></h1>
+    <div class="role">System Engineer · <span id="typed"></span><span class="caret"></span></div>
+    <p class="lead">I build and support core banking solutions for lending: loan facilities, drawdowns, repayment schedules and interest cycles. I connect them with Kafka, Avro and REST integrations.</p>
+    <div class="btns">
+      <a class="btn primary" href="Resume.pdf" download>Download Resume</a>
+      <a class="btn ghost" href="#contact">Contact Me</a>
     </div>
-
-    <div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-offset="0" class="scrollspy-example" tabindex="0">
-        <h4 style="padding-top: 50px; padding-left: 200px;" id="scrollspyHeading1"><br></h4>
-        <div class="about">
-            <div class="abt1">
-                <img style="border-radius: 50%;" src="cropped.jpeg" width="400%">
-            </div>
-            <div class="abt2">
-                <h3 style="color:aquamarine">About Me</h3><br>
-                <p>Hi, I'm Anusha Minnakanti! As a final-year Computer Science Engineering student, I have a deep passion for learning and exploring emerging technologies. My quick adaptability and self-motivation enable me to apply my skills effectively across diverse domains. Outside the binary world, I am an adventurous spirit who finds joy in traveling and discovering new places. These experiences fuel my curiosity and drive for growth. I am currently seeking internships and job opportunities that will challenge me to enhance my skills, broaden my perspectives, and make a meaningful impact. I'm always open to new collaborations, opportunities, and knowledge-sharing. Let's connect and together explore the ever-evolving world of technology!</p>
-            </div>
-        </div><br><br><br><br>
-
-        <h4 id="scrollspyHeading2" style="color:aquamarine; padding-left: 100px; padding-bottom: 50px; font-size: 30px;">SKILLS</h4>
-        <div class="container">
-            <div class="row">
-                <div class="col-6" style="padding-right: 60px;">
-                    <h4>Programming Languages</h4>
-                    <p class="pbnames">C</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated prol" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
-                    </div><br>
-                    <p class="pbnames">Python</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated prol" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width: 85%"></div>
-                    </div><br>
-                    <p class="pbnames">Java</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated prol" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
-                    </div>
-                    <br><br><br>
-                    <h4>Frontend Development</h4>
-                    <p class="pbnames">HTML</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated frol" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
-                    </div><br>
-                    <p class="pbnames">CSS</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated frol" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
-                    </div><br>
-                    <p class="pbnames">Javascript</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated frol" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
-                    </div><br>
-                </div>
-                <div class="col-6" style="padding-left: 100px;">
-                    <h4>Databases</h4>
-                    <p class="pbnames">SQL</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 80%"></div>
-                    </div><br>
-                    <br><br>
-                    <h4>DSA</h4>
-                    <p class="pbnames">Data Structures and Algorithms</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
-                    </div><br>
-                    <p class="pbnames">Design and Analysis of Algorithms</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 80%"></div>
-                    </div>
-                    <br><br>
-                    <h4>TECHNOLOGIES</h4>
-                    <p class="pbnames">Internet of Things</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
-                    </div><br>
-                    <p class="pbnames">Machine Learning</p>
-                    <div class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
-                    </div><br>
-                </div>
-            </div>
-        </div><br><br><br>
-
-        <h4 id="scrollspyHeading3" style="color:aquamarine; padding-left: 100px; padding-bottom: 50px; font-size: 30px;">Education</h4>
-        <section>
-            <div class="container">
-                <div class="row">
-                    <div class="col-6">
-                        <div class="card">
-                            <div class="card-header">
-                                2021-2025 Present
-                            </div>
-                            <div class="card-body">
-                                <blockquote class="blockquote mb-0">
-                                    <div style="display: flex; flex-direction: row;">
-                                        <i class="fa-solid fa-user-graduate" style="padding-right:50px; font-size: 60px; padding-left: 20px;"></i>
-                                        <p>B.TECH CSE with IoT</p>
-                                    </div>
-                                    <footer class="blockquote-footer" style="padding-left:140px ;">VVIT, Nambur</footer>
-                                </blockquote>
-                            </div>
-                        </div><br>
-                        <div class="card">
-                            <div class="card-header">
-                                2019-2021
-                            </div>
-                            <div class="card-body">
-                                <blockquote class="blockquote mb-0">
-                                    <div style="display: flex; flex-direction: row;">
-                                        <i class="fa-solid fa-user-graduate" style="padding-right:50px; font-size: 60px; padding-left: 20px;"></i>
-                                        <p>HIGHER SECONDARY CERTIFICATE</p>
-                                    </div>
-                                    <footer class="blockquote-footer" style="padding-left:140px ;">Sri Chaitanya Junior College, Guntur</footer>
-                                </blockquote>
-                            </div>
-                        </div><br>
-                        <div class="card">
-                            <div class="card-header">
-                                2018-2019
-                            </div>
-                            <div class="card-body">
-                                <blockquote class="blockquote mb-0">
-                                    <div style="display: flex; flex-direction: row;">
-                                        <i class="fa-solid fa-user-graduate" style="padding-right:50px; font-size: 60px; padding-left: 20px;"></i>
-                                        <p>SECONDARY SCHOOL CERTIFICATE</p>
-                                    </div>
-                                    <footer class="blockquote-footer" style="padding-left:140px ;">Sri Chaitanya School, Chilakaluripet</footer>
-                                </blockquote>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-6">
-                        <img src="edu.png" alt="edu" style="padding-left: 80px;">
-                    </div>
-                </div>
-            </div>
-        </section><br><br><br>
-
-        <h4 id="scrollspyHeading4" style="color:aquamarine; padding-left: 100px; padding-bottom: 50px; font-size: 30px;">Projects</h4>
-        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-indicators">
-                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
-            </div>
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img src="bms.png" class="d-block w-100" alt="...">
-                </div>
-                <div class="carousel-item">
-                    <img src="SmartHelmet.png" class="d-block w-100" alt="...">
-                </div>
-                <div class="carousel-item">
-                    <img src="SmartPlant.png" class="d-block w-100" alt="...">
-                </div>
-                <div class="carousel-item">
-                    <img src="CropReco.png" class="d-block w-100" alt="...">
-                </div>
-            </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Next</span>
-            </button>
-        </div>
-        <br><br>
-
-        <!-- Existing HTML code -->
-        <h4 id="scrollspyHeading4" style="color:aquamarine; padding-left: 100px; padding-top: 50px; font-size: 30px;">Internships</h4>
-        <div class="container my-5">
-          <div class="row align-items-center">
-            <div class="col-md-6">
-              <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                <div class="card-body">
-                  <h5 class="card-title text-turquoise">Engineering Intern &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Feb 2024 - Jan 2025</h5>
-                  <br><p class="card-text text-brown">Sense Semiconductors & IT Solutions PVT.LTD</p>
-                  <p class="card-text text-white">During my internship, I gained hands-on experience in various engineering tasks, including circuit design, software development, and project management. I worked closely with the R&D team to develop innovative solutions for the company's clients, showcasing my problem-solving skills and ability to adapt to new technologies.</p>
-                  
-
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 d-flex justify-content-start">
-              <div class="card border-2 border-white rounded-3 hover-border-blue transition">
-                <img src="inten9.jpg" class="card-img-top img-fluid" style="max-width: 300px;" alt="Internship Image">
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="container my-5">
-          <div class="row align-items-center">
-            <div class="col-md-6 d-flex justify-content-end">
-              <div class="card border-2 border-white rounded-3 hover-border-blue transition">
-                <img src="java1.jpg" class="card-img-top img-fluid" style="max-width: 300px;" alt="Internship Image">
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                <div class="card-body">
-                  <h5 class="card-title text-turquoise">Java Development Intern &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;July 2024 - Sep 2024</h5>
-                  <br><p class="card-text text-white">Octanet Services Pvt. Ltd.</p>
-                  <p class="card-text text-white">As a Java Development Intern, I focused on strengthening my core programming skills and understanding of software development principles. During the internship, I gained hands-on experience in designing and implementing Java-based applications, as well as learning the fundamentals of backend development.</p>
-                  <div class="d-flex justify-content-center">
-                    <a class="resumebtn small-btn" href="OCTANET.pdf" download>View Certificate</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="container my-5">
-          <div class="row align-items-center">
-            <div class="col-md-6">
-              <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                <div class="card-body">
-                  <h5 class="card-title text-turquoise">DataScience Virtual Internship  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sep 2023 - Dec 2023</h5>
-                  <br><p class="card-text text-white">EduSkills, Supported by Altair </p>
-                  <p class="card-text text-white">During this virtual internship, I developed a strong foundation in data science concepts and explored practical applications of data analytics and machine learning. The program provided hands-on experience with data processing, statistical analysis, and visualization techniques, enhancing both my technical and analytical skills.</p>
-                  <div class="d-flex justify-content-center">
-                    <a class="resumebtn small-btn" href="DS.pdf" download>View Certificate</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 d-flex justify-content-start">
-              <div class="card border-2 border-white rounded-3 hover-border-blue transition">
-                <img src="datascience.jpg" class="card-img-top img-fluid" style="max-width: 300px;" alt="Internship Image">
-              </div>
-            </div>
-          </div>
-        </div>
-        
-
-<!-- Existing HTML code -->
-
-
-<h4 id="scrollspyHeading6" style="color:aquamarine; padding-left: 100px; padding-bottom: 50px; font-size: 30px;">Certifications</h4>
-<div id="certificatesCarousel" class="carousel slide" data-bs-ride="carousel">
-    <div class="carousel-inner">
-        <!-- Certificate 1 -->
-        <div class="carousel-item active">
-            <div class="row">
-                <div class="col-12 d-flex justify-content-center">
-                    <img src="NPTEL LOGO.png" class="img-fluid" alt="Python Programming Certificate" style="max-width: 600px;">
-                </div>
-            </div>
-            <div class="row mt-4">
-                <div class="col-md-6 offset-md-3">
-                    <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                        <div class="card-body">
-                            <h5 class="card-title text-turquoise">Python Programming</h5>
-                            <p class="card-text text-white">Completed a comprehensive course on Python programming, covering fundamental concepts, data structures, and advanced topics.</p>
-                            <p class="card-text text-brown">Issued by NPTEL</p>
-                            <div class="d-flex justify-content-center">
-                                <a class="resumebtn small-btn" href="NPTEL PYTHON.pdf" target="_blank">View Certificate</a>
-                            </div>
-                            <br>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Certificate 2 -->
-        <div class="carousel-item">
-          <div class="row">
-              <div class="col-12 d-flex justify-content-center">
-                  <img src="Coursera.jpg" class="img-fluid" alt="IT Automation Certificate" style="max-width: 600px;">
-              </div>
-          </div>
-          <div class="row mt-4">
-              <div class="col-md-6 offset-md-3">
-                  <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                      <div class="card-body">
-                          <h5 class="card-title text-turquoise">IT Automation using Python</h5>
-                          <p class="card-text text-white">Completed a comprehensive course on Python programming with a focus on automating real-world IT tasks, covering topics such as scripting, troubleshooting, managing systems at scale, and utilizing cloud technologies.</p>
-                          <p class="card-text text-brown">Issued by Coursera</p>
-                          <div class="d-flex justify-content-center">
-                              <a class="resumebtn small-btn" href="Coursera IT Automation.pdf" target="_blank">View Certificate</a>
-                          </div>
-                          <br>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </div>
-        <!-- Certificate 3 -->
-        <div class="carousel-item">
-            <div class="row">
-                <div class="col-12 d-flex justify-content-center">
-                    <img src="NPTEL LOGO.png" class="img-fluid" alt="IIoT Certificate" style="max-width: 600px;">
-                </div>
-            </div>
-            <div class="row mt-4">
-                <div class="col-md-6 offset-md-3">
-                    <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                        <div class="card-body">
-                            <h5 class="card-title text-turquoise">Industrial Internet of Things</h5>
-                            <p class="card-text text-white">Gained knowledge and understanding of the Industrial Internet of Things, including its applications, technologies, and best practices.</p>
-                            <p class="card-text text-brown">Issued by NPTEL</p>
-                            <div class="d-flex justify-content-center">
-                                <a class="resumebtn small-btn" href="anushaIIOT.pdf" target="_blank">View Certificate</a>
-                            </div>
-                            <br>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Certificate 4 -->
-        <div class="carousel-item">
-          <div class="row">
-              <div class="col-12 d-flex justify-content-center">
-                  <img src="edx harvard.jpg" class="img-fluid" alt="Introduction to Computer Science Certificate" style="max-width: 600px;">
-              </div>
-          </div>
-          <div class="row mt-4">
-              <div class="col-md-6 offset-md-3">
-                  <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                      <div class="card-body">
-                          <h5 class="card-title text-turquoise">Introduction to Computer Science</h5>
-                          <p class="card-text text-white">Completed an introductory course on computer science, covering fundamental concepts, algorithms, and problem-solving techniques.</p>
-                          <p class="card-text text-brown">Issued by edX (Harvard University)</p>
-                          <div class="d-flex justify-content-center">
-                              <a class="resumebtn small-btn" href="CS50x.pdf" target="_blank">View Certificate</a>
-                          </div>
-                          <br>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </div>
-        <!-- Certificate 5 -->
-        <div class="carousel-item">
-          <div class="row">
-              <div class="col-12 d-flex justify-content-center">
-                  <img src="wipro logo.jpg" class="img-fluid" alt="Java Full Stack Certificate" style="max-width: 600px;">
-              </div>
-          </div>
-          <div class="row mt-4">
-              <div class="col-md-6 offset-md-3">
-                  <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                      <div class="card-body">
-                          <h5 class="card-title text-turquoise">Java Full Stack</h5>
-                          <p class="card-text text-white">Completed an extensive program on full-stack Java development, covering both front-end and back-end technologies, including Java, HTML/CSS, JavaScript, and database integration, along with frameworks such as Spring Boot.</p>
-                          <p class="card-text text-brown">Issued by Wipro talentnext</p>
-                          <div class="d-flex justify-content-center">
-                              <a class="resumebtn small-btn" href="Wipro.pdf" target="_blank">View Certificate</a>
-                          </div>
-                          <br>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </div>
-        <!-- Certificate 6 -->
-        <div class="carousel-item">
-            <div class="row">
-                <div class="col-12 d-flex justify-content-center">
-                    <img src="EDX Ibm.jpg" class="img-fluid" alt="SQL Certificate" style="max-width: 600px;">
-                </div>
-            </div>
-            <div class="row mt-4">
-                <div class="col-md-6 offset-md-3">
-                    <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                        <div class="card-body">
-                            <h5 class="card-title text-turquoise">Introduction to SQL</h5>
-                            <p class="card-text text-white">Learned the basics of SQL, including data manipulation, queries, and database management.</p>
-                            <p class="card-text text-brown">Issued by edX</p>
-                            <div class="d-flex justify-content-center">
-                                <a class="resumebtn small-btn" href="SQL.pdf" target="_blank">View Certificate</a>
-                            </div>
-                            <br>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Certificate 7 -->
-        <div class="carousel-item">
-          <div class="row">
-              <div class="col-12 d-flex justify-content-center">
-                  <img src="NPTEL LOGO.png" class="img-fluid" alt="Cloud Computing Certificate" style="max-width: 600px;">
-              </div>
-          </div>
-          <div class="row mt-4">
-              <div class="col-md-6 offset-md-3">
-                  <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                      <div class="card-body">
-                          <h5 class="card-title text-turquoise">Cloud Computing</h5>
-                          <p class="card-text text-white">Completed a course on Cloud Computing, covering fundamental concepts, cloud service models, and cloud deployment strategies.</p>
-                          <p class="card-text text-brown">Issued by NPTEL</p>
-                          <div class="d-flex justify-content-center">
-                              <a class="resumebtn small-btn" href="Cloud Computing.pdf" target="_blank">View Certificate</a>
-                          </div>
-                          <br>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </div>
-
-       <!-- Certificate 8 -->
-        <div class="carousel-item">
-          <div class="row">
-              <div class="col-12 d-flex justify-content-center">
-                  <img src="aws edx.jpg" class="img-fluid" alt="AWS Certificate" style="max-width: 600px;">
-              </div>
-          </div>
-          <div class="row mt-4">
-              <div class="col-md-6 offset-md-3">
-                  <div class="card border-2 border-white rounded-3 bg-dark hover-border-blue transition">
-                      <div class="card-body">
-                          <h5 class="card-title text-turquoise">AWS Cloud Practitioner Essentials</h5>
-                          <p class="card-text text-white">Completed a foundational course on AWS, covering core cloud concepts, key AWS services, security, and architecture best practices, providing a comprehensive understanding of how to use AWS for cloud-based solutions.</p>
-                          <p class="card-text text-brown">Issued by edX (AWS)</p>
-                          <div class="d-flex justify-content-center">
-                              <a class="resumebtn small-btn" href="AWS EDX.pdf" target="_blank">View Certificate</a>
-                          </div>
-                          <br>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </div>
-        
-    </div> 
-    <div class="carousel-indicators">
-        <button type="button" data-bs-target="#certificatesCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-        <button type="button" data-bs-target="#certificatesCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-        <button type="button" data-bs-target="#certificatesCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-        <button type="button" data-bs-target "#certificatesCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
-        <button type="button" data-bs-target="#certificatesCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
-        <button type="button" data-bs-target="#certificatesCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
-        <button type="button" data-bs-target="#certificatesCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
-        <button type="button" data-bs-target="#certificatesCarousel" data-bs-slide-to="7" aria-label="Slide 8"></button>
+    <div class="socials">
+      <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/minnakanti-anusha-bbb1b824a/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a target="_blank" rel="noopener" href="https://github.com/MinnakantiAnusha" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="mailto:minnakantianusha0@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#certificatesCarousel" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#certificatesCarousel" data-bs-slide="next">
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-    </button>
-</div>
-<br><br><br>
-
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  </div>
+  <div class="bk rv">
+    <div class="bk-top">
+      <div class="bank-cards">
+        <div class="card-float card-1" style="--delay: 0s"><svg viewBox="0 0 48 32" aria-hidden="true"><rect x="2" y="2" width="44" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="12" cy="10" r="3" fill="currentColor"/><line x1="8" y1="20" x2="40" y2="20" stroke="currentColor" stroke-width="1"/></svg></div>
+        <div class="card-float card-2" style="--delay: 0.3s"><svg viewBox="0 0 48 32" aria-hidden="true"><rect x="2" y="2" width="44" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="12" cy="10" r="3" fill="currentColor"/><line x1="8" y1="20" x2="40" y2="20" stroke="currentColor" stroke-width="1"/></svg></div>
+        <div class="card-float card-3" style="--delay: 0.6s"><svg viewBox="0 0 48 32" aria-hidden="true"><rect x="2" y="2" width="44" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="12" cy="10" r="3" fill="currentColor"/><line x1="8" y1="20" x2="40" y2="20" stroke="currentColor" stroke-width="1"/></svg></div>
+      </div>
+      <div><b>Finacle · Loan Lifecycle</b><small>Banking automation in action</small></div>
+      <span class="live"><i class="dot"></i> LIVE</span>
     </div>
+    <div class="bk-mid">
+      <div class="ring">
+        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" class="r-bg"/><circle cx="60" cy="60" r="50" class="r-fg"/></svg>
+        <div class="ring-t"><b>62%</b><small>repaid</small></div>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="on"><i>1</i>Facility created</li>
+        <li><i>2</i>Drawdown posted</li>
+        <li><i>3</i>Repayment schedule</li>
+        <li><i>4</i>Interest cycle closed</li>
+      </ol>
+    </div>
+    <div class="bk-feed" id="stream"></div>
+  </div>
+  </div></header>
+
+<main>
+<section style="padding-top:0"><div class="wrap">
+  <div class="stats">
+    <div class="stat rv"><b data-count="1" data-suffix="+">0</b><span>Year in core banking</span></div>
+    <div class="stat rv"><b data-count="5">0</b><span>Lending domains: Facilities, Drawdowns, Schedules, Cycles, Accounts</span></div>
+    <div class="stat rv"><b data-count="9.12">0</b><span>B.Tech CGPA</span></div>
+    <div class="stat rv"><b data-count="85" data-suffix="%">0</b><span>Infosys training score</span></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2 class="title">About Me</h2><p class="sub">Developer in a banking world</p>
+  <div class="about">
+    <div class="photo rv"><img src="cropped.jpeg" alt="Anusha Minnakanti"></div>
+    <div class="rv">
+      <p>I am a <b>System Engineer at Infosys</b>. I work in the <b>Finacle unit</b> on core banking customisations for <b>DNB Bank</b> in Oslo, Norway.</p>
+      <p>My focus is <b>event-driven lending solutions</b>. I build, test and validate loan events, add the loan details they need, and publish them to <b>Kafka with Avro</b>. I find production issues with Kubernetes logs and Splunk.</p>
+      <p>I hold a B.Tech in Computer Science with IoT from VVIT. I enjoy travelling and learning new technology. I am open to collaboration and knowledge-sharing.</p>
+    </div>
+  </div>
+  <h3 style="margin:50px 0 14px" class="rv">How a loan event flows</h3>
+  <div class="pipe rv">
+    <div class="node"><span class="ic">🏦</span>Finacle Core Banking<small>A loan event is raised</small></div><div class="link"></div>
+    <div class="node"><span class="ic">⚙️</span>Enricher<small>Adds the loan details</small></div><div class="link"></div>
+    <div class="node"><span class="ic">📨</span>Kafka topic<small>Avro · Confluent</small></div><div class="link"></div>
+    <div class="node"><span class="ic">🖥️</span>Downstream apps<small>Read the event</small></div>
+  </div>
+  <p class="rv" style="margin-top:14px;color:var(--muted);font-size:.88rem">I watch this flow with Splunk and Kubernetes logs. The settings live in Kubernetes ConfigMaps.</p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2 class="title">Experience</h2><p class="sub">Where I work now</p>
+  <div class="tl">
+    <div class="tl-item rv">
+      <h3>System Engineer (Developer, Finacle Unit)</h3>
+      <div class="meta">Infosys · Client: DNB Bank ASA, Oslo, Norway · Aug 2025 – Present</div>
+      <ul>
+        <li><b>Develop and enhance</b> Finacle core banking applications: customisation, integration and business-date synchronisation.</li>
+        <li><b>Build and validate event-driven solutions</b> for lending (Loan Facilities, Drawdowns, Repayment Schedules, Interest Cycles, Loan Accounts) using Domain Data Schema (DDS).</li>
+        <li><b>Design, test and troubleshoot REST integrations</b> between Finacle Core Banking and downstream applications.</li>
+        <li><b>Publish enriched events</b> to Kafka with Avro serialisation (Confluent), headers and client-ID authentication.</li>
+        <li><b>Write PostgreSQL queries</b> for data analysis and reconciliation, and set notice status from business rules.</li>
+        <li><b>Investigate production issues</b> with Kubernetes logs and Splunk. Manage config through ConfigMaps.</li>
+        <li><b>Ship with CI/CD:</b> Git pull requests, then Azure DevOps for Docker image build, push to ACR and deployment.</li>
+      </ul>
+    </div>
+    <div class="tl-item rv">
+      <h3>Engineering Intern</h3>
+      <div class="meta">Sense Semiconductors and IT Solutions Pvt. Ltd, Mangalagiri · Feb 2024 – Jan 2025</div>
+      <ul><li>Built IoT-based automation solutions with hardware-software integration, and worked with embedded systems and real-time applications.</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2 class="title">Skills</h2><p class="sub">What I work with</p>
+  <div class="grid">
+    <div class="card rv"><h3>🏦 Banking &amp; Finacle</h3><div class="chips">
+      <span class="chip">Finacle Core Banking</span><span class="chip">Lending</span><span class="chip">Loan Life Cycle</span><span class="chip">Domain Data Schema (DDS)</span>
+      <span class="chip">Banking Integrations</span><span class="chip">Business-date Sync</span></div></div>
+    <div class="card rv"><h3>📨 Events &amp; Integration</h3><div class="chips">
+      <span class="chip">Apache Kafka</span><span class="chip">Avro</span><span class="chip">Confluent Schema Registry</span><span class="chip">Event-Driven Architecture</span><span class="chip">REST APIs</span></div></div>
+    <div class="card rv"><h3>💻 Languages &amp; Frameworks</h3><div class="chips">
+      <span class="chip">Java</span><span class="chip">JavaScript (Node.js)</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Spring Boot</span><span class="chip">Angular</span><span class="chip">JPA / JDBC</span><span class="chip">HTML / CSS</span></div></div>
+    <div class="card rv"><h3>🗄️ Databases</h3><div class="chips">
+      <span class="chip">PostgreSQL</span><span class="chip">MySQL</span></div></div>
+    <div class="card rv"><h3>🚀 DevOps &amp; Monitoring</h3><div class="chips">
+      <span class="chip">Kubernetes</span><span class="chip">Splunk</span><span class="chip">Docker</span><span class="chip">Azure DevOps CI/CD</span><span class="chip">ACR</span><span class="chip">Git / GitHub</span><span class="chip">AWS</span></div></div>
+    <div class="card rv"><h3>🛠️ Tools</h3><div class="chips">
+      <span class="chip">IntelliJ IDEA</span><span class="chip">VS Code</span></div></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2 class="title">Projects</h2><p class="sub">Training and academic work</p>
+  <div class="grid proj">
+    <div class="card rv"><span class="tag">Java · Spring Boot · Angular · MySQL · Dec 2025</span><h3>CineBook</h3>
+      <p>Online movie ticket booking system built in Infosys training. It has movie listing, show selection and seat booking. It uses MVC and RESTful architecture.</p><a class="more" href="CineBook.html">Open project →</a></div>
+    <div class="card rv"><img src="bms.png" alt="Bank Management System"><span class="tag">Banking demo</span><h3>Bank Management System</h3>
+      <p>A bank-style demo application with an account interface.</p><a class="more" href="BMS.html">Open project →</a></div>
+    <div class="card rv"><img src="CropReco.png" alt="Crop Recommendation"><span class="tag">ML · CNN · React.js · 2024</span><h3>Crop Recommendation System</h3>
+      <p>Uses soil and climate data to recommend crops, with 97.8% accuracy on a CNN model.</p><a class="more" href="CropRecommendation.html">Open project →</a></div>
+    <div class="card rv"><img src="SmartHelmet.png" alt="Smart Helmet"><span class="tag">IoT</span><h3>Smart Helmet</h3>
+      <p>An IoT safety helmet project.</p><a class="more" href="smarthelmet.html">Open project →</a></div>
+    <div class="card rv"><img src="SmartPlant.png" alt="Smart Plant"><span class="tag">IoT</span><h3>Smart Plant</h3>
+      <p>An IoT plant monitoring project.</p><a class="more" href="Smartplant.html">Open project →</a></div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2 class="title">Education</h2><p class="sub">Where I learned the basics</p>
+  <div class="edu">
+    <div class="card rv"><span class="yr">2021 – 2025</span><h3>B.Tech, Computer Science with IoT</h3><p>Vasireddy Venkatadri Institute of Technology, Nambur<br><b style="color:var(--green)">CGPA 9.12</b></p></div>
+    <div class="card rv"><span class="yr">2019 – 2021</span><h3>Intermediate</h3><p>Sri Chaitanya Junior College, Guntur<br><b style="color:var(--green)">98.2%</b></p></div>
+  </div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+  <h2 class="title">Certifications</h2><p class="sub">Click to view the certificate</p>
+  <div class="certs">
+    <a class="cert rv" target="_blank" rel="noopener" href="AWS EDX.pdf"><b>AWS Cloud Practitioner Essentials</b><span>edX (AWS)</span></a>
+    <a class="cert rv" target="_blank" rel="noopener" href="CS50x.pdf"><b>CS50: Introduction to Computer Science</b><span>edX (Harvard)</span></a>
+    <a class="cert rv" target="_blank" rel="noopener" href="SQL.pdf"><b>Introduction to SQL</b><span>edX (IBM)</span></a>
+    <a class="cert rv" target="_blank" rel="noopener" href="Wipro.pdf"><b>Java Full Stack</b><span>Wipro TalentNext</span></a>
+    <a class="cert rv" target="_blank" rel="noopener" href="Cloud Computing.pdf"><b>Cloud Computing (Elite Silver)</b><span>NPTEL</span></a>
+    <a class="cert rv" target="_blank" rel="noopener" href="Coursera IT Automation.pdf"><b>IT Automation using Python</b><span>Coursera</span></a>
+    <a class="cert rv" target="_blank" rel="noopener" href="NPTEL PYTHON.pdf"><b>Python Programming</b><span>NPTEL</span></a>
+    <a class="cert rv" target="_blank" rel="noopener" href="anushaIIOT.pdf"><b>Industrial Internet of Things</b><span>NPTEL</span></a>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap rv">
+  <h2 class="title" style="justify-content:center">Let's Connect</h2>
+  <p>I am open to collaboration, learning and new opportunities. Send me a message.</p>
+  <div class="btns" style="justify-content:center">
+    <a class="btn primary" href="mailto:minnakantianusha0@gmail.com">Email Me</a>
+    <a class="btn primary" target="_blank" rel="noopener" href="https://www.linkedin.com/in/minnakanti-anusha-bbb1b824a/">LinkedIn</a>
+    <a class="btn primary" target="_blank" rel="noopener" href="https://github.com/MinnakantiAnusha">GitHub</a>
+  </div>
+</div></section>
+</main>
+
+<div id="skyline" aria-hidden="true"></div>
+<footer>© 2026 Anusha Minnakanti · Views are my own and not those of Infosys or DNB Bank.</footer>
+<script src="script.js"></script>
 </body>
 </html>
